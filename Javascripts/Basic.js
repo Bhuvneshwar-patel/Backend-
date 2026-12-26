@@ -37,3 +37,6 @@ a()
 console.log(a);
 
 console.log(typeof(a));
+
+obj.name = "Anil";
+console.log(obj);
