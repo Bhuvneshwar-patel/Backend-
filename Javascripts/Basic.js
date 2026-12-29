@@ -40,3 +40,9 @@ console.log(typeof(a));
 
 obj.name = "Anil";
 console.log(obj);
+
+
+//////////////////////////////////////FUNCTION AND DATES ///////////////////////////// 29/12/2026
+
+const now = new Date()
+console.log(now)

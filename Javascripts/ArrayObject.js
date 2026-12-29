@@ -50,4 +50,8 @@ console.log(Object.values(student));
 console.log(Object.keys(student));
 console.log(Object.entries(student))//return 2d form 
 
+for(let ans of Object.entries(student)){
+    console.log(ans);
+}
+
 
