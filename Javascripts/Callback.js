@@ -62,3 +62,16 @@ const sum = arr4.reduce((accumulator,num)=>{
 
 console.log(sum)
 // --------------====================================================
+ 
+//SET  it return unique value 
+
+const arr5 = [9,4,5,7,8,0,1,2,1]
+
+const set = new Set(arr5)
+
+set.add(45)//add new value in set 
+
+console.log(set.has(45));//value present so return true 
+console.log(set)
+
+
